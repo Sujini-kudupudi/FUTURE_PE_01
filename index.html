@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediQuick Diagnostics & Clinic – Smart Healthcare</title>
+  <meta name="description" content="Experience clinical precision powered by AI. Advanced diagnostic infrastructure for rapid results and personalized care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="#" class="logo">Medi<span>Quick</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Locations</a>
+      </nav>
+      <button class="btn-primary" onclick="openModal()">Book Now</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-content" data-animate="fade-up">
+          <span class="badge">Leading Diagnostic Excellence</span>
+          <h1>Smart Healthcare<br /><em>for Modern Life</em></h1>
+          <p>Experience clinical precision powered by AI. Our advanced diagnostic infrastructure ensures rapid results and personalized care journeys for every patient.</p>
+          <div class="hero-actions">
+            <button class="btn-primary btn-lg" onclick="openModal()">Book Appointment</button>
+            <a href="#services" class="btn-ghost btn-lg">Explore Services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num" data-count="50000">0</span><span class="stat-label">Trusted Patients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-count="100">0</span><span class="stat-label">Specialist Doctors</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-count="15">0</span><span class="stat-label">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" data-animate="fade-left">
+          <div class="hero-img-wrap">
+            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=700&q=80" alt="Modern medical consultation" loading="lazy" />
+            <div class="float-card float-card-1">
+              <span class="material-symbols-outlined">calendar_month</span>
+              <div>
+                <strong>Next Available</strong>
+                <small>Dr. Sarah Miller · Today 2:30 PM</small>
+              </div>
+            </div>
+            <div class="float-card float-card-2 emergency">
+              <span class="material-symbols-outlined">emergency</span>
+              <div>
+                <strong>Emergency</strong>
+                <small>+1 (800) MEDI-NOW</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <div class="trust-strip">
+      <div class="container trust-inner">
+        <div class="trust-item"><span class="material-symbols-outlined">verified</span> ISO 9001:2015 Certified</div>
+        <div class="trust-item"><span class="material-symbols-outlined">science</span> NABL Accredited Labs</div>
+        <div class="trust-item"><span class="material-symbols-outlined">schedule</span> Results in 6 Hours</div>
+        <div class="trust-item"><span class="material-symbols-outlined">home_health</span> Free Home Collection</div>
+        <div class="trust-item"><span class="material-symbols-outlined">support_agent</span> 24/7 Expert Support</div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section-pad" id="about">
+      <div class="container about-inner">
+        <div class="about-images" data-animate="fade-right">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=500&q=80" alt="Medical lab" loading="lazy" />
+          </div>
+          <div class="about-img-side">
+            <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&q=80" alt="Doctor" loading="lazy" />
+            <div class="about-badge">
+              <span class="about-badge-num">15+</span>
+              <span>Years of Clinical Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content" data-animate="fade-left">
+          <span class="section-tag">Our Story</span>
+          <h2>Redefining Diagnostics Through Empathy & Expertise</h2>
+          <p>Founded on the principle of accessibility, MediQuick has spent over a decade bridging the gap between advanced medical technology and patient-centric care. Our mission is to provide every individual with precise, actionable health insights.</p>
+          <ul class="checklist">
+            <li><span class="material-symbols-outlined">verified</span> ISO 9001:2015 Certified Laboratories</li>
+            <li><span class="material-symbols-outlined">verified</span> AI-Integrated Patient Monitoring</li>
+            <li><span class="material-symbols-outlined">verified</span> 24/7 Emergency Diagnostic Support</li>
+          </ul>
+          <a href="#contact" class="btn-outline">Learn Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section-pad" id="services">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">What We Offer</span>
+          <h2>Specialized Healthcare Services</h2>
+          <p>From routine checkups to complex cardiac screenings, we offer a comprehensive suite of diagnostic services tailored to your health needs.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card" data-animate="fade-up" data-delay="0">
+            <div class="service-icon primary-icon"><span class="material-symbols-outlined">medical_services</span></div>
+            <h3>Full Body Checkups</h3>
+            <p>Comprehensive health assessments covering over 80 vital parameters for total peace of mind.</p>
+            <a href="#packages" class="service-link">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+          </div>
+          <div class="service-card" data-animate="fade-up" data-delay="1">
+            <div class="service-icon secondary-icon"><span class="material-symbols-outlined">biotech</span></div>
+            <h3>Diagnostic Testing</h3>
+            <p>Advanced molecular and pathological testing with rapid turnaround times and high accuracy.</p>
+            <a href="#packages" class="service-link">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+          </div>
+          <div class="service-card" data-animate="fade-up" data-delay="2">
+            <div class="service-icon primary-icon"><span class="material-symbols-outlined">bloodtype</span></div>
+            <h3>Blood Tests</h3>
+            <p>NABL accredited blood profile testing with home sample collection services available.</p>
+            <a href="#packages" class="service-link">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+          </div>
+          <div class="service-card" data-animate="fade-up" data-delay="3">
+            <div class="service-icon secondary-icon"><span class="material-symbols-outlined">cardiology</span></div>
+            <h3>Heart Screening</h3>
+            <p>State-of-the-art ECG, Echo, and TMT services managed by expert cardiologists.</p>
+            <a href="#packages" class="service-link">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+          </div>
+          <div class="service-card" data-animate="fade-up" data-delay="4">
+            <div class="service-icon primary-icon"><span class="material-symbols-outlined">female</span></div>
+            <h3>Women's Health</h3>
+            <p>Specialized diagnostic packages focusing on maternal care and preventative screening.</p>
+            <a href="#packages" class="service-link">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+          </div>
+          <div class="service-card" data-animate="fade-up" data-delay="5">
+            <div class="service-icon secondary-icon"><span class="material-symbols-outlined">health_and_safety</span></div>
+            <h3>Preventive Healthcare</h3>
+            <p>Early detection programs designed to identify health risks before they become issues.</p>
+            <a href="#packages" class="service-link">Learn More <span class="material-symbols-outlined">arrow_forward</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section class="booking-section section-pad">
+      <div class="container">
+        <div class="booking-card" data-animate="fade-up">
+          <div class="booking-form-side">
+            <h2>Schedule Your Visit</h2>
+            <p>Book a priority appointment with our specialists in under 60 seconds.</p>
+            <form class="booking-form" id="bookingForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bName">Full Name</label>
+                  <input type="text" id="bName" placeholder="John Doe" required />
+                </div>
+                <div class="form-group">
+                  <label for="bPhone">Phone Number</label>
+                  <input type="tel" id="bPhone" placeholder="+1 (555) 000-0000" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="bEmail">Email Address</label>
+                <input type="email" id="bEmail" placeholder="john@example.com" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="bService">Select Service</label>
+                  <select id="bService">
+                    <option>Full Body Checkup</option>
+                    <option>Diagnostic Testing</option>
+                    <option>Heart Screening</option>
+                    <option>Blood Tests</option>
+                    <option>Women's Health</option>
+                    <option>Preventive Care</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="bDate">Date & Time</label>
+                  <input type="datetime-local" id="bDate" required />
+                </div>
+              </div>
+              <button type="submit" class="btn-primary btn-full">Confirm Booking</button>
+            </form>
+          </div>
+          <div class="booking-img-side">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80" alt="Clinic reception" loading="lazy" />
+            <div class="booking-overlay"></div>
+            <div class="booking-overlay-content">
+              <span class="material-symbols-outlined">schedule</span>
+              <strong>Results Ready in 6 Hours</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section class="doctors section-pad" id="doctors">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Our Team</span>
+          <h2>Our Leading Specialists</h2>
+          <p>Expertise you can trust, care you can feel.</p>
+        </div>
+        <div class="doctors-grid">
+          <div class="doctor-card" data-animate="fade-up" data-delay="0">
+            <div class="doctor-img">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. James Wilson" loading="lazy" />
+              <div class="doctor-badge online">● Online</div>
+            </div>
+            <div class="doctor-info">
+              <div class="doctor-meta">
+                <div>
+                  <h3>Dr. James Wilson</h3>
+                  <p>Senior Cardiologist</p>
+                </div>
+                <div class="rating"><span class="material-symbols-outlined filled">star</span> 4.9</div>
+              </div>
+              <small>12+ Years Experience</small>
+              <button class="btn-outline btn-sm" onclick="openModal()">Book Consultation</button>
+            </div>
+          </div>
+          <div class="doctor-card" data-animate="fade-up" data-delay="1">
+            <div class="doctor-img">
+              <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=400&q=80" alt="Dr. Sarah Chen" loading="lazy" />
+              <div class="doctor-badge online">● Online</div>
+            </div>
+            <div class="doctor-info">
+              <div class="doctor-meta">
+                <div>
+                  <h3>Dr. Sarah Chen</h3>
+                  <p>Pathology Lead</p>
+                </div>
+                <div class="rating"><span class="material-symbols-outlined filled">star</span> 4.8</div>
+              </div>
+              <small>10+ Years Experience</small>
+              <button class="btn-outline btn-sm" onclick="openModal()">Book Consultation</button>
+            </div>
+          </div>
+          <div class="doctor-card" data-animate="fade-up" data-delay="2">
+            <div class="doctor-img">
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80" alt="Dr. Elena Rodriguez" loading="lazy" />
+              <div class="doctor-badge available">● Available</div>
+            </div>
+            <div class="doctor-info">
+              <div class="doctor-meta">
+                <div>
+                  <h3>Dr. Elena Rodriguez</h3>
+                  <p>General Medicine</p>
+                </div>
+                <div class="rating"><span class="material-symbols-outlined filled">star</span> 5.0</div>
+              </div>
+              <small>18+ Years Experience</small>
+              <button class="btn-outline btn-sm" onclick="openModal()">Book Consultation</button>
+            </div>
+          </div>
+          <div class="doctor-card" data-animate="fade-up" data-delay="3">
+            <div class="doctor-img">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80" alt="Dr. Michael Vaughan" loading="lazy" />
+              <div class="doctor-badge busy">● Busy</div>
+            </div>
+            <div class="doctor-info">
+              <div class="doctor-meta">
+                <div>
+                  <h3>Dr. Michael Vaughan</h3>
+                  <p>Radiology Expert</p>
+                </div>
+                <div class="rating"><span class="material-symbols-outlined filled">star</span> 4.7</div>
+              </div>
+              <small>15+ Years Experience</small>
+              <button class="btn-outline btn-sm" onclick="openModal()">Book Consultation</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEALTH PACKAGES -->
+    <section class="packages section-pad" id="packages">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Health Packages</span>
+          <h2>Invest in Your Health</h2>
+          <p>Curated screening bundles designed for every life stage and need.</p>
+        </div>
+        <div class="packages-grid">
+          <div class="package-card" data-animate="fade-up" data-delay="0">
+            <div class="package-name">Basic Vital</div>
+            <div class="package-price">$49<span>/test</span></div>
+            <ul class="package-features">
+              <li><span class="material-symbols-outlined">check_circle</span> CBC & Blood Sugar</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Lipid Profile</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Urine Analysis</li>
+            </ul>
+            <button class="btn-outline btn-full" onclick="openModal()">Select Plan</button>
+          </div>
+          <div class="package-card" data-animate="fade-up" data-delay="1">
+            <div class="package-name">Diabetes Care</div>
+            <div class="package-price">$89<span>/test</span></div>
+            <ul class="package-features">
+              <li><span class="material-symbols-outlined">check_circle</span> HbA1c & Fasting</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Kidney Function</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Specialist Consult</li>
+            </ul>
+            <button class="btn-outline btn-full" onclick="openModal()">Select Plan</button>
+          </div>
+          <div class="package-card package-featured" data-animate="fade-up" data-delay="2">
+            <div class="featured-badge">Most Popular</div>
+            <div class="package-name">Premium Full Body</div>
+            <div class="package-price">$199<span>/test</span></div>
+            <ul class="package-features">
+              <li><span class="material-symbols-outlined">check_circle</span> 80+ Parameters</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Cardiac Screening</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Vitamin Profile</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Free Home Collection</li>
+            </ul>
+            <button class="btn-white btn-full" onclick="openModal()">Book Premium</button>
+          </div>
+          <div class="package-card" data-animate="fade-up" data-delay="3">
+            <div class="package-name">Senior Citizen</div>
+            <div class="package-price">$129<span>/test</span></div>
+            <ul class="package-features">
+              <li><span class="material-symbols-outlined">check_circle</span> Bone Density Test</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Thyroid Profile</li>
+              <li><span class="material-symbols-outlined">check_circle</span> Lung Health Check</li>
+            </ul>
+            <button class="btn-outline btn-full" onclick="openModal()">Select Plan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section-pad">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Patient Stories</span>
+          <h2>Trusted by Thousands</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-animate="fade-up" data-delay="0">
+            <div class="stars">★★★★★</div>
+            <p>"The reporting speed at MediQuick is unmatched. I received my full body scan results within 6 hours. Truly digital healthcare."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Robert Fox" loading="lazy" />
+              <div><strong>Robert Fox</strong><small>Tech Executive</small></div>
+            </div>
+          </div>
+          <div class="testimonial-card" data-animate="fade-up" data-delay="1">
+            <div class="stars">★★★★★</div>
+            <p>"Incredible care for seniors. They made my father feel so comfortable during his cardiac screening. Highly recommended."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sarah Jenkins" loading="lazy" />
+              <div><strong>Sarah Jenkins</strong><small>Graphic Designer</small></div>
+            </div>
+          </div>
+          <div class="testimonial-card" data-animate="fade-up" data-delay="2">
+            <div class="stars">★★★★★</div>
+            <p>"The patient portal is so easy to use! Accessing my health records has never been this intuitive. Love the experience."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Mark Thompson" loading="lazy" />
+              <div><strong>Mark Thompson</strong><small>Software Engineer</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-info" data-animate="fade-right">
+          <span class="section-tag light">Contact Us</span>
+          <h2>Reach Out to Our Experts</h2>
+          <p>Have questions about our tests? We're here to help 24/7.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon primary"><span class="material-symbols-outlined">call</span></div>
+              <div><strong>Emergency Helpline</strong><span>+1 (800) MEDI-NOW</span></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon secondary"><span class="material-symbols-outlined">mail</span></div>
+              <div><strong>Email Enquiries</strong><span>care@mediquick.com</span></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon primary"><span class="material-symbols-outlined">location_on</span></div>
+              <div><strong>Main Center</strong><span>123 Health Plaza, Central District</span></div>
+            </div>
+          </div>
+          <div class="hours-card">
+            <p class="hours-title">Business Hours</p>
+            <p><strong>Mon – Sat:</strong> 08:00 AM – 09:00 PM</p>
+            <p><strong>Sunday:</strong> <span class="teal">09:00 AM – 01:00 PM (OPD Only)</span></p>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-animate="fade-left">
+          <form class="contact-form glass-form" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <select>
+              <option>General Enquiry</option>
+              <option>Corporate Tie-up</option>
+              <option>Feedback</option>
+            </select>
+            <textarea rows="4" placeholder="How can we help?"></textarea>
+            <button type="submit" class="btn-primary btn-full">Submit Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section-pad">
+      <div class="container">
+        <div class="cta-card" data-animate="fade-up">
+          <div class="cta-glow"></div>
+          <h2>Your Health Deserves Better Care</h2>
+          <p>Join 50,000+ patients who trust MediQuick for their annual health screenings and diagnostic needs.</p>
+          <button class="btn-white btn-lg" onclick="openModal()">Schedule Appointment</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="logo light">Medi<span>Quick</span></div>
+        <p>The empathetic expert in digital diagnostics and clinical care. Precision, speed, and trust.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="tel:+18006334669">Emergency: +1 (800) MEDI-NOW</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#" class="teal">Patient Portal</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Body Checkups</a></li>
+          <li><a href="#services">Blood Profiles</a></li>
+          <li><a href="#services">Radiology</a></li>
+          <li><a href="#services">Cardiology</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Website"><span class="material-symbols-outlined">public</span></a>
+          <a href="#" aria-label="Share"><span class="material-symbols-outlined">share</span></a>
+          <a href="#" aria-label="Community"><span class="material-symbols-outlined">groups</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 MediQuick Diagnostics & Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/18006334669" class="whatsapp-fab" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+    <span class="material-symbols-outlined">chat</span>
+    <span>Chat with us</span>
+  </a>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <h2 id="modalTitle">Book an Appointment</h2>
+      <p>Fill in your details and we'll confirm within minutes.</p>
+      <form class="booking-form" id="modalForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="mName">Full Name</label>
+            <input type="text" id="mName" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="mPhone">Phone</label>
+            <input type="tel" id="mPhone" placeholder="+1 (555) 000-0000" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="mEmail">Email</label>
+          <input type="email" id="mEmail" placeholder="john@example.com" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="mService">Service</label>
+            <select id="mService">
+              <option>Full Body Checkup</option>
+              <option>Diagnostic Testing</option>
+              <option>Heart Screening</option>
+              <option>Blood Tests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mDate">Date & Time</label>
+            <input type="datetime-local" id="mDate" required />
+          </div>
+        </div>
+        <button type="submit" class="btn-primary btn-full">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUCCESS TOAST -->
+  <div class="toast" id="toast">
+    <span class="material-symbols-outlined">check_circle</span>
+    <span id="toastMsg">Appointment booked! We'll confirm shortly.</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
